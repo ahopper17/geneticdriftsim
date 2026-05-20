@@ -1,0 +1,101 @@
+/* Genetic drift simulator -- App.css
+ *
+ * Light, neutral styling so the chart is the centerpiece.
+ * Adjust freely; nothing here is load-bearing for the simulation.
+ */
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  color: #555;
+  margin: 0 0 1.75rem;
+  line-height: 1.55;
+  max-width: 60ch;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.controls button {
+  padding: 0.5rem 1.1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  border: 1px solid #c8c8c8;
+  background: white;
+  color: #222;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.1s, border-color 0.1s;
+}
+
+.controls button:hover:not(:disabled) {
+  background: #f0f4fa;
+  border-color: #8aa8c8;
+}
+
+.controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stats {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-variant-numeric: tabular-nums;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.stats .badge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.stats .badge.fixed {
+  background: #d6ecf7;
+  color: #1b5b80;
+}
+
+.stats .badge.lost {
+  background: #fbdcdc;
+  color: #962020;
+}
+
+.chart-wrap {
+  background: white;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 1rem 0.5rem 1.5rem 0;
+}
+
+footer {
+  margin-top: 1.75rem;
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  max-width: 60ch;
+}
